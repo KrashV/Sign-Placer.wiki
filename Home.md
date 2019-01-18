@@ -25,7 +25,7 @@ Now launch Starbound.
 # Usage
 
 In Starbound, open starting crafting menu (`C` by default) and craft Sign Placer: it's totally free!
-
+![Crafting preview](https://i.imgur.com/nJANsv6.png)
 Now, go to debug mode: open chat and run next command:
 
 > /debug
